@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_2060972_pharmacy.pharmacist" name="x_2060972_pharmacy.pharmacist">8fc49d8a93c503108cbbf738dd03d6c2</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-25 17:33:25</sys_created_on>
+        <sys_id>47c49d8a93c503108cbbf738dd03d6c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>8fc49d8a93c503108cbbf738dd03d6c2</sys_name>
+        <sys_package display_value="Smart Healthcare Pharmacy Management System" source="x_2060972_pharmacy">cfc49d8a93c503108cbbf738dd03d696</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Healthcare Pharmacy Management System">cfc49d8a93c503108cbbf738dd03d696</sys_scope>
+        <sys_update_name>sys_embedded_help_role_47c49d8a93c503108cbbf738dd03d6c5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-25 17:33:25</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

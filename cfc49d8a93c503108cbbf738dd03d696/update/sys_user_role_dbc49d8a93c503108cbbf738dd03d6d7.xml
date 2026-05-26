@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Pharmacy application administrator</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>sbXdm//tN36PF4Q6jdkkxAPjtOPpcgmd8NhjT3cWNig=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2060972_pharmacy.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-25 17:33:26</sys_created_on>
+        <sys_id>dbc49d8a93c503108cbbf738dd03d6d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2060972_pharmacy.admin</sys_name>
+        <sys_package display_value="Smart Healthcare Pharmacy Management System" source="x_2060972_pharmacy">cfc49d8a93c503108cbbf738dd03d696</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Healthcare Pharmacy Management System">cfc49d8a93c503108cbbf738dd03d696</sys_scope>
+        <sys_update_name>sys_user_role_dbc49d8a93c503108cbbf738dd03d6d7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-25 17:33:26</sys_updated_on>
+    </sys_user_role>
+</record_update>
