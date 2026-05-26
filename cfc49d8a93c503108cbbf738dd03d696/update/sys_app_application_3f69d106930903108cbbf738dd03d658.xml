@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+        <description>Internal pharmacy operations menu for inventory and administration.</description>
+        <device_type>browser</device_type>
+        <hint/>
+        <name/>
+        <order>100</order>
+        <roles>x_2060972_pharmacy.admin,x_2060972_pharmacy.pharmacist</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-25 17:56:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3f69d106930903108cbbf738dd03d658</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Smart Healthcare Pharmacy Management</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Smart Healthcare Pharmacy Management System" source="x_2060972_pharmacy">cfc49d8a93c503108cbbf738dd03d696</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Healthcare Pharmacy Management System">cfc49d8a93c503108cbbf738dd03d696</sys_scope>
+        <sys_update_name>sys_app_application_3f69d106930903108cbbf738dd03d658</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-25 17:56:40</sys_updated_on>
+        <title>Smart Healthcare Pharmacy Management</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
